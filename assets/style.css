@@ -1,0 +1,139 @@
+/* Power BI Dark Canvas & Visual Container Theme */
+.stApp {
+    background-color: #0F172A;
+    color: #F8FAFC;
+    font-family: 'Segoe UI', 'Inter', sans-serif;
+}
+
+/* Hide default Streamlit padding for a tight Power BI single-screen canvas */
+.block-container {
+    padding-top: 1.1rem;
+    padding-bottom: 1rem;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    max-width: 100%;
+}
+
+section[data-testid="stSidebar"] {
+    background-color: #090E1A;
+    border-right: 1px solid #1E293B;
+}
+
+section[data-testid="stSidebar"] * {
+    color: #E2E8F0 !important;
+}
+
+/* Power BI Top Title Banner */
+.pbi-banner {
+    background: linear-gradient(90deg, #162238 0%, #1E293B 100%);
+    border: 1px solid #2A3B55;
+    border-left: 5px solid #F2C811;
+    border-radius: 4px;
+    padding: 0.65rem 1.1rem;
+    margin-bottom: 0.7rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.pbi-banner h2 {
+    margin: 0;
+    font-size: 1.3rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: #FFFFFF;
+    text-transform: uppercase;
+}
+
+.pbi-source {
+    font-size: 0.75rem;
+    color: #F2C811;
+    background-color: rgba(242, 200, 17, 0.12);
+    border: 1px solid rgba(242, 200, 17, 0.35);
+    padding: 0.22rem 0.65rem;
+    border-radius: 3px;
+    font-weight: 600;
+}
+
+/* Power BI Headline KPI Callout Cards */
+.pbi-kpi-card {
+    background-color: #162238;
+    border: 1px solid #263650;
+    border-radius: 4px;
+    padding: 0.65rem 0.9rem;
+    text-align: center;
+    height: 100%;
+}
+
+.pbi-kpi-title {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #94A3B8;
+    font-weight: 600;
+    margin-bottom: 0.15rem;
+}
+
+.pbi-kpi-number {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #FFFFFF;
+    line-height: 1.15;
+}
+
+.pbi-kpi-delta-pos {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #22C55E;
+    margin-top: 0.15rem;
+}
+
+.pbi-kpi-delta-neg {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #EF4444;
+    margin-top: 0.15rem;
+}
+
+.pbi-kpi-sub {
+    font-size: 0.74rem;
+    color: #38BDF8;
+    margin-top: 0.15rem;
+}
+
+/* Power BI Visual Card Wrapper */
+.pbi-card-header {
+    background-color: #162238;
+    border-top: 1px solid #263650;
+    border-left: 1px solid #263650;
+    border-right: 1px solid #263650;
+    padding: 0.45rem 0.8rem;
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: #F1F5F9;
+    border-radius: 4px 4px 0 0;
+}
+
+/* Insight & Recommendation Cards */
+.insight-box {
+    background-color: #162238;
+    border-left: 4px solid #38BDF8;
+    border-top: 1px solid #263650;
+    border-right: 1px solid #263650;
+    border-bottom: 1px solid #263650;
+    padding: 0.75rem 1rem;
+    border-radius: 4px;
+    margin-bottom: 0.6rem;
+    font-size: 0.88rem;
+    color: #E2E8F0;
+}
+
+.rec-box {
+    background-color: #1A2842;
+    border-left: 4px solid #F2C811;
+    padding: 0.75rem 1rem;
+    border-radius: 4px;
+    margin-bottom: 0.6rem;
+    font-size: 0.88rem;
+    color: #E2E8F0;
+}
