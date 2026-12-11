@@ -1,7 +1,29 @@
 # Retail & E-Commerce Sales Analytics Suite
 
-**[Live Interactive Dashboard](https://superstore-sales-analytics-fhxinxbzgwtjk9wjtlr4k7.streamlit.app/) | [GitHub Repository](https://github.com/likithams09/superstore-sales-analytics)**
+[![Live Streamlit App](https://img.shields.io/badge/Live_Dashboard-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://superstore-sales-analytics-fhxinxbzgwtjk9wjtlr4k7.streamlit.app/)
+[![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/likithams09/superstore-sales-analytics)
+[![Python 3.11+](https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![SQLite](https://img.shields.io/badge/Database-SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)](https://www.sqlite.org/)
 
+**[Launch Live Interactive Dashboard](https://superstore-sales-analytics-fhxinxbzgwtjk9wjtlr4k7.streamlit.app/) | [Explore GitHub Source Code](https://github.com/likithams09/superstore-sales-analytics)**
+
+---
+
+## Live Project Links
+
+* **Live Interactive Dashboard:** https://superstore-sales-analytics-fhxinxbzgwtjk9wjtlr4k7.streamlit.app/
+* **GitHub Repository:** https://github.com/likithams09/superstore-sales-analytics
+
+---
+
+## Project Objectives
+
+* **Automate Data Hygiene:** Build a repeatable cleaning pipeline that audits missing values, removes duplicate records, standardizes text formatting, and engineers derived metrics (`Order Month`, `Profit Margin (%)`, `Shipping Days`).
+* **Design a Relational Backend:** Structure cleaned sales records into a 3rd Normal Form (3NF) SQLite database (`customers`, `products`, and `orders` / `sales_transactions`).
+* **Bridge SQL & Python Analytics:** Pair modular `.sql` analytical scripts (using joins, aggregations, subqueries, and window functions) with interactive Python visualizations.
+* **Deliver Self-Service BI:** Provide multi-select global filters, 8 dynamic KPI cards, and automated rule-based business recommendations that adapt instantly to any filtered slice or uploaded CSV/Excel file.
+
+---
 ---
 
 ## Project Overview
@@ -74,13 +96,10 @@
 
 ## Dashboard Output Screenshots
 
-### 1. Executive Overview & Live KPI Cards
-![Executive Overview and KPI Cards](assets/verview_kpis.png.jpeg)
-
-### 2. Visual Analytics Matrix (Trends, Geo-Map & Sub-Categories)
+### 1. Visual Analytics Matrix (Trends, Geo-Map & Sub-Categories)
 ![Visual Analytics Matrix](assets/charts_matrix.png.jpeg)
 
-### 3. Interactive SQLite Query Runner
+### 2. Interactive SQLite Query Runner
 ![SQLite Query Runner](assets/sql_runner.png.jpeg)
 
 ---
