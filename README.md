@@ -146,3 +146,22 @@ superstore-sales-analytics/
     ├── verview_kpis.png.jpeg     # Screenshot 1: Executive KPI cards
     ├── charts_matrix.png.jpeg    # Screenshot 2: Interactive charts & US map
     └── sql_runner.png.jpeg       # Screenshot 3: SQLite Query Runner
+    ## Future Enhancements
+
+* **Time-Series Sales Forecasting:** Integrate **Prophet** or **SARIMA** models to forecast monthly revenue and seasonal Q4 demand spikes, helping inventory teams plan stock levels ahead of peak months.
+* **Discount Optimization & Margin Simulator:** Build an interactive "What-If" pricing slider inside the dashboard so business managers can simulate how capping discounts at 15%–20% impacts net profit across low-margin sub-categories like Tables and Bookcases.
+* **RFM Customer Segmentation & Churn Alerts:** Expand the customer module with automated **Recency, Frequency, and Monetary (RFM)** scoring to flag high-value buyers at risk of churning and trigger targeted retention campaigns.
+* **Automated Executive Report Exports:** Add one-click generation of formatted **PDF and Excel executive summaries** containing filtered KPI cards, Plotly chart snapshots, and rule-based recommendations.
+* **Cloud Data Warehouse Migration:** Upgrade storage from local SQLite (`sales.db`) to a cloud-hosted **PostgreSQL** or **Snowflake** database with scheduled ETL pipelines for multi-user enterprise deployment.
+* **Natural Language to SQL Assistant:** Integrate a lightweight LLM query layer allowing non-technical stakeholders to ask plain-English business questions and automatically generate and run SQLite queries.
+
+---
+
+## References
+
+1. **Primary Dataset:** Tableau & Kaggle Superstore Retail Sales Dataset (`Sample - Superstore.csv`) — https://www.kaggle.com/datasets/vivek468/superstore-dataset-final
+2. **Streamlit Documentation:** Open-Source Python Framework for Interactive Data Applications — https://docs.streamlit.io/
+3. **Plotly Python Graphing Library:** Interactive Charts, Dual-Axis Plots, and Choropleth Maps — https://plotly.com/python/
+4. **SQLite Documentation:** Relational Database Engine, Indexing, and SQL Window Functions — https://www.sqlite.org/docs.html
+5. **Pandas Documentation:** Data Cleaning, Grouping, and Time-Series Manipulation in Python — https://pandas.pydata.org/docs/
+6. **NumPy Documentation:** Numerical Computing and Vectorized Financial Calculations — https://numpy.org/doc/
