@@ -24,7 +24,6 @@
 * **Deliver Self-Service BI:** Provide multi-select global filters, 8 dynamic KPI cards, and automated rule-based business recommendations that adapt instantly to any filtered slice or uploaded CSV/Excel file.
 
 ---
----
 
 ## Project Overview
 * Automated end-to-end retail data analytics pipeline built with Python, SQLite, SQL, and Streamlit.
@@ -33,11 +32,6 @@
 
 ---
 
-## Live Project Links
-* **Live Dashboard:** https://superstore-sales-analytics-fhxinxbzgwtjk9wjtlr4k7.streamlit.app/
-* **GitHub Repository:** https://github.com/likithams09/superstore-sales-analytics
-
----
 
 ## Project Objectives
 * Automate data quality checks, duplicate removal, and missing value handling on retail sales records.
