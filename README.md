@@ -15,13 +15,15 @@ An end-to-end retail business intelligence and data analytics solution built wit
 ## Dashboard Preview
 
 ### Executive Overview & KPI Callouts
-![Executive Overview](assets/overview_kpis.png)
+
+![Sales Analytics Dashboard](assets/charts_matrix.png.jpeg)
+
 
 ### Interactive Charts & Segment Trend Matrix
-![Charts and Trend Matrix](assets/charts_matrix.png)
+![Charts and Trend Matrix](assets/charts_matrix.png.jpeg)
 
 ### SQLite Relational Query Runner
-![SQLite Query Runner](assets/sql_runner.png)
+![SQLite Query Runner](assets/sql_runner.png.jpeg)
 
 ## Project Structure
 
@@ -52,4 +54,3 @@ superstore_analytics/
     ├── sales_analysis.sql        # Revenue, profit, monthly & regional queries
     ├── product_analysis.sql      # Top products, sub-categories & returns
     └── customer_analysis.sql     # Repeat buyers, order frequency & AOV
-    
