@@ -1,4 +1,4 @@
-# Retail & E-Commerce Sales Analytics Suite
+# Retail & E-Commerce Sales Analytics 
 
 [![Live Streamlit App](https://img.shields.io/badge/Live_Dashboard-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://superstore-sales-analytics-fhxinxbzgwtjk9wjtlr4k7.streamlit.app/)
 [![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/likithams09/superstore-sales-analytics)
