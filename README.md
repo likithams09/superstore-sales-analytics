@@ -1,167 +1,112 @@
 # Retail & E-Commerce Sales Analytics Suite
 
-[![Live Streamlit App](https://img.shields.io/badge/Live_Dashboard-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://superstore-sales-analytics-fhxinxbzgwtjk9wjtlr4k7.streamlit.app/)
-[![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/likithams09/superstore-sales-analytics)
-[![Python 3.11+](https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![SQLite](https://img.shields.io/badge/Database-SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)](https://www.sqlite.org/)
-
-**[Launch Live Interactive Dashboard](https://superstore-sales-analytics-fhxinxbzgwtjk9wjtlr4k7.streamlit.app/) | [Explore GitHub Source Code](https://github.com/likithams09/superstore-sales-analytics)**
+**[Live Interactive Dashboard](https://superstore-sales-analytics-fhxinxbzgwtjk9wjtlr4k7.streamlit.app/) | [GitHub Repository](https://github.com/likithams09/superstore-sales-analytics)**
 
 ---
 
 ## Project Overview
-
-The **Retail & E-Commerce Sales Analytics Suite** transforms raw transactional retail data into executive-ready business intelligence. Rather than relying on static spreadsheets, this end-to-end solution automates data quality auditing, cleans and enriches order records in Python, normalizes transactions into a relational SQLite database (`sales.db`), executes analytical SQL queries, and delivers real-time visual analytics through a Power BI-inspired Streamlit workspace.
-
-Analyzing **$2.30M in revenue** across **5,009 distinct orders**, **37,873 units sold**, and **793 customers**, the platform uncovers hidden margin leaks, seasonal demand spikes, and high-retention customer segments in real time.
+* Automated end-to-end retail data analytics pipeline built with Python, SQLite, SQL, and Streamlit.
+* Cleans raw transactional data, normalizes records into a relational database, and renders interactive visual analytics.
+* Replaces static spreadsheets with live filtering, SQL query execution, and automated business recommendations.
 
 ---
 
 ## Live Project Links
-
-* **Live Interactive Dashboard:** https://superstore-sales-analytics-fhxinxbzgwtjk9wjtlr4k7.streamlit.app/
+* **Live Dashboard:** https://superstore-sales-analytics-fhxinxbzgwtjk9wjtlr4k7.streamlit.app/
 * **GitHub Repository:** https://github.com/likithams09/superstore-sales-analytics
 
 ---
 
 ## Project Objectives
-
-* **Automate Data Hygiene:** Build a repeatable cleaning pipeline that audits missing values, removes duplicate records, standardizes text formatting, and engineers derived metrics (`Order Month`, `Profit Margin (%)`, `Shipping Days`).
-* **Design a Relational Backend:** Structure cleaned sales records into a 3rd Normal Form (3NF) SQLite database (`customers`, `products`, and `orders` / `sales_transactions`).
-* **Bridge SQL & Python Analytics:** Pair modular `.sql` analytical scripts (using joins, aggregations, subqueries, and window functions) with interactive Python visualizations.
-* **Deliver Self-Service BI:** Provide multi-select global filters, 8 dynamic KPI cards, and automated rule-based business recommendations that adapt instantly to any filtered slice or uploaded CSV/Excel file.
+* Automate data quality checks, duplicate removal, and missing value handling on retail sales records.
+* Design a normalized SQLite database (`sales.db`) separating customer, product, and transaction tables.
+* Execute analytical SQL queries using joins, aggregations, subqueries, and window functions.
+* Build a multi-page Streamlit dashboard with dynamic sidebar filters and interactive Plotly charts.
+* Generate automated, rule-based business insights directly from active dataset selections.
 
 ---
 
 ## Dataset Description
-
-* **Primary Dataset:** Superstore Retail Sales Dataset (`Sample - Superstore.csv` — 9,994 line-item transactions spanning 531 active cities across 4 US regions).
-* **Flexible Ingestion:** Supports custom CSV and Excel uploads (up to 200MB) directly from the sidebar, alongside an automatic fallback sample generator for zero-setup testing.
-* **Core Data Dimensions:**
-  * **Order Tracking:** `Order ID`, `Order Date`, `Ship Date`, `Shipping Days`
-  * **Customer Profiles:** `Customer ID`, `Customer Name`, `Segment` (`Consumer`, `Corporate`, `Home Office`)
-  * **Geographic Hierarchy:** `Region`, `State`, `City`
-  * **Product Catalog:** `Category`, `Sub-Category`, `Product Name`
-  * **Financial Metrics:** `Sales`, `Quantity`, `Discount`, `Profit`, `Profit Margin (%)`
+* **Primary Dataset:** Superstore Retail Sales Dataset (`Sample - Superstore.csv`).
+* **Custom Uploads:** Supports direct CSV and Excel file uploads from the sidebar workspace.
+* **Data Dimensions:**
+  * **Orders:** Order ID, Order Date, Ship Date, and Shipping Days.
+  * **Customers:** Customer ID, Customer Name, and Segment (Consumer, Corporate, Home Office).
+  * **Geography:** Region, State, and City.
+  * **Products:** Category, Sub-Category, and Product Name.
+  * **Financials:** Sales, Quantity, Discount, Profit, and Profit Margin.
 
 ---
 
 ## Technologies Used
-
-* **Core Language:** Python 3.11+
-* **Data Engineering & Analytics:** Pandas, NumPy
-* **Relational Database & Querying:** SQLite3, SQL (CTEs, Window Functions, Joins, Aggregations)
-* **Interactive Data Visualization:** Plotly Express, Matplotlib, Seaborn
-* **Frontend & Styling:** Streamlit, Custom CSS (Power BI Dark Navy Workspace Theme)
-* **Deployment & Version Control:** Streamlit Community Cloud, Git, GitHub
+* **Programming:** Python 3.11+
+* **Data Processing:** Pandas, NumPy
+* **Database:** SQLite3, SQL
+* **Visualization:** Plotly Express, Matplotlib, Seaborn
+* **Dashboard & Deployment:** Streamlit, Custom CSS, Git, GitHub
 
 ---
 
 ## Project Workflow
+* **Step 1 — Data Audit:** Load raw CSV/Excel files and check for missing cells, duplicates, and invalid entries.
+* **Step 2 — Cleaning & Enrichment:** Standardize text and dates, engineer derived columns, and save the cleaned CSV.
+* **Step 3 — Database Loading:** Populate normalized `customers`, `products`, and `orders` tables in SQLite.
+* **Step 4 — SQL & KPI Analysis:** Run modular `.sql` queries and compute dynamic business KPIs.
+* **Step 5 — Interactive Dashboard:** Render filtered Plotly visuals, maps, and automated recommendations.
 
-```text
-Raw CSV / Excel File
-        │
-        ▼
-[1. Data Quality Audit] ──► Checks missing cells, duplicates & invalid sales
-        │
-        ▼
-[2. Cleaning & Feature Engineering] ──► Standardizes dates/categories & saves clean CSV
-        │
-        ▼
-[3. SQLite Normalization] ──► Populates customers, products & transactions tables
-        │
-        ▼
-[4. SQL & KPI Engine] ──► Executes modular .sql scripts & calculates 8 live KPIs
-        │
-        ▼
-[5. Streamlit BI Workspace] ──► Interactive charts, maps & automated recommendations
-Customer & Profitability Risk Segmentation
-The analytics engine segments orders and buyers to pinpoint both growth drivers and margin risks:
+---
 
-High-Retention Repeat Buyers: 98.49% of active customers placed 2 or more distinct orders, forming a reliable recurring revenue base across B2B and consumer accounts.
+## Key Business & Risk Insights
+* **Discount Margin Erosion:** Higher promotional discount tiers reduce line-item profit and create net losses on certain orders.
+* **Category Profitability Gaps:** High-revenue categories do not always yield high profit margins due to discounting and product costs.
+* **Seasonal Demand Peaks:** Monthly trend tracking highlights recurring year-end sales surges for proactive inventory planning.
+* **Customer Retention Value:** Tracking repeat buyer frequency helps identify loyal segments and opportunities to re-engage one-time shoppers.
 
-High-Value Enterprise & Consumer Anchors: Consumer Technology leads segment performance with $406,400 in sales and $70,798 in net profit across 809 orders.
+---
 
-Discount-Driven Margin Erosion: Orders carrying aggressive promotional discounts (30% and above) frequently push line-item profit below zero, turning high top-line sales into net losses.
+## Streamlit Dashboard Pages
+* **Sales Dashboard (Overview):** Executive KPI cards, monthly sales and profit combo chart, state sales map, and category breakdown.
+* **Product & Discount Analytics:** Profit-versus-discount scatter analysis, sub-category margins, and loss-making product tables.
+* **Customer & Regional Deep-Dive:** Customer segment comparisons, order frequency distributions, and top-performing states and cities.
+* **Data Cleaning, Insights & SQL:** Live SQLite Query Runner (`database/sales.db`), data quality audit, and business recommendations.
 
-Key Risk & Business Insights
-Headline Financial Scorecard: Generated $2.30M in total revenue and $286.4K in net profit at a 12.47% overall profit margin and $458.61 Average Order Value (AOV).
+---
 
-Severe Margin Gap in Furniture: Although Consumer Furniture generated $391,049 in revenue across 917 orders, heavy discounting and shipping costs compressed net profit to just $6,991 (~1.79% margin).
+## Dashboard Output Screenshots
 
-Pronounced Q4 Revenue Surge: Monthly trend analysis reveals consistent sales and profit acceleration from September through December, signaling a critical window for Q3 inventory buildup.
+### 1. Executive Overview & Live KPI Cards
+![Executive Overview and KPI Cards](assets/verview_kpis.png.jpeg)
 
-Top Product & Regional Drivers: Phones ($330K) and Chairs ($328K) lead sub-category sales, while California (exceeding $400K) and New York anchor geographic revenue.
+### 2. Visual Analytics Matrix (Trends, Geo-Map & Sub-Categories)
+![Visual Analytics Matrix](assets/charts_matrix.png.jpeg)
 
-Streamlit Dashboard Pages
-Sales Dashboard (Overview): Features 8 live KPI cards, a dual-axis Monthly Sales & Profit combo chart, a US State Choropleth sales map, Top Sub-Categories bar chart, and a Segment/Category profitability matrix.
+### 3. Interactive SQLite Query Runner
+![SQLite Query Runner](assets/sql_runner.png.jpeg)
 
-Product & Discount Analytics: Evaluates profit-versus-discount correlations, sub-category margins, and loss-making products requiring pricing review.
+---
 
-Customer & Regional Deep-Dive: Breaks down customer segment revenue, order frequency distributions, and top-performing states and cities.
+## Installation and Local Setup
+* **Clone Repository:** `git clone https://github.com/likithams09/superstore-sales-analytics.git`
+* **Navigate to Folder:** `cd superstore-sales-analytics`
+* **Create Virtual Environment:** `python -m venv venv`
+* **Activate Environment (Windows PowerShell):** `.\venv\Scripts\Activate.ps1`
+* **Install Dependencies:** `pip install -r requirements.txt`
+* **Run Application:** `streamlit run app.py`
 
-Data Cleaning, Insights & SQL: Houses an interactive SQLite Query Runner (database/sales.db) to inspect and run .sql files live, alongside the raw data quality report and automated business recommendations.
+---
 
-Dashboard Screenshots
-1. Executive Overview & Live KPI Cards
-Real-time KPI scorecard tracking $2.30M Revenue, $286.4K Profit, 12.47% Margin, $458.61 AOV, 5,009 Orders, 37,873 Units Sold, 793 Customers, and 98.49% Repeat Rate.
-
-2. Visual Analytics Matrix (Trends, Geo-Map & Sub-Categories)
-Interactive monthly revenue/profit trends, state-level choropleth distribution, top sub-category comparisons, and segment profitability tables.
-
-3. Interactive SQLite Query Runner
-Select modular .sql scripts (customer_analysis.sql, sales_analysis.sql, product_analysis.sql), review the SQL queries, and execute them directly against database/sales.db.
-superstore-sales-analytics/
-│
-├── app.py                        # Main Streamlit dashboard application
-├── requirements.txt              # Python dependencies
-├── README.md                     # Project documentation
-├── .gitignore                    # Ignored files and cache directories
-│
-├── data/
-│   ├── raw/                      # Raw Superstore CSV/Excel dataset
-│   └── processed/                # Cleaned output dataset
-│
-├── database/
-│   └── sales.db                  # Normalized SQLite relational database
-│
-├── modules/
-│   ├── __init__.py               # Package initializer
-│   ├── data_loader.py            # Dataset ingestion and upload handler
-│   ├── data_cleaning.py          # Quality report, cleaning, and derived columns
-│   ├── database.py               # SQLite schema creation and data loading
-│   ├── sql_queries.py            # SQL file parser and query runner
-│   ├── kpi_calculations.py       # Dynamic calculation of 8 KPIs
-│   ├── visualizations.py         # Interactive Plotly charts and maps
-│   └── business_insights.py      # Rule-based automated insights & recommendations
-│
-├── sql/
-│   ├── sales_analysis.sql        # Revenue, profit, MoM growth, and regional queries
-│   ├── product_analysis.sql      # Top products, category margins, and discount queries
-│   └── customer_analysis.sql     # Repeat buyers, purchase frequency, and segment queries
-│
-└── assets/
-    ├── style.css                 # Power BI-inspired dark navy dashboard styling
-    ├── verview_kpis.png.jpeg     # Screenshot 1: Executive KPI cards
-    ├── charts_matrix.png.jpeg    # Screenshot 2: Interactive charts & US map
-    └── sql_runner.png.jpeg       # Screenshot 3: SQLite Query Runner
-    ## Future Enhancements
-
-* **Time-Series Sales Forecasting:** Integrate **Prophet** or **SARIMA** models to forecast monthly revenue and seasonal Q4 demand spikes, helping inventory teams plan stock levels ahead of peak months.
-* **Discount Optimization & Margin Simulator:** Build an interactive "What-If" pricing slider inside the dashboard so business managers can simulate how capping discounts at 15%–20% impacts net profit across low-margin sub-categories like Tables and Bookcases.
-* **RFM Customer Segmentation & Churn Alerts:** Expand the customer module with automated **Recency, Frequency, and Monetary (RFM)** scoring to flag high-value buyers at risk of churning and trigger targeted retention campaigns.
-* **Automated Executive Report Exports:** Add one-click generation of formatted **PDF and Excel executive summaries** containing filtered KPI cards, Plotly chart snapshots, and rule-based recommendations.
-* **Cloud Data Warehouse Migration:** Upgrade storage from local SQLite (`sales.db`) to a cloud-hosted **PostgreSQL** or **Snowflake** database with scheduled ETL pipelines for multi-user enterprise deployment.
-* **Natural Language to SQL Assistant:** Integrate a lightweight LLM query layer allowing non-technical stakeholders to ask plain-English business questions and automatically generate and run SQLite queries.
+## Future Enhancements
+* **Time-Series Forecasting:** Add Prophet or SARIMA models to forecast upcoming monthly revenue and seasonal demand.
+* **Discount Margin Simulator:** Build interactive pricing sliders to simulate profit impact before applying promotional discounts.
+* **RFM Customer Segmentation:** Implement Recency, Frequency, and Monetary scoring to flag churn risks automatically.
+* **Automated Report Exports:** Add one-click PDF and Excel executive summary downloads with embedded charts.
+* **Cloud Database Migration:** Upgrade local SQLite storage to PostgreSQL or Snowflake for multi-user scaling.
 
 ---
 
 ## References
-
-1. **Primary Dataset:** Tableau & Kaggle Superstore Retail Sales Dataset (`Sample - Superstore.csv`) — https://www.kaggle.com/datasets/vivek468/superstore-dataset-final
-2. **Streamlit Documentation:** Open-Source Python Framework for Interactive Data Applications — https://docs.streamlit.io/
-3. **Plotly Python Graphing Library:** Interactive Charts, Dual-Axis Plots, and Choropleth Maps — https://plotly.com/python/
-4. **SQLite Documentation:** Relational Database Engine, Indexing, and SQL Window Functions — https://www.sqlite.org/docs.html
-5. **Pandas Documentation:** Data Cleaning, Grouping, and Time-Series Manipulation in Python — https://pandas.pydata.org/docs/
-6. **NumPy Documentation:** Numerical Computing and Vectorized Financial Calculations — https://numpy.org/doc/
+* **Dataset Source:** Tableau & Kaggle Superstore Retail Dataset — https://www.kaggle.com/datasets/vivek468/superstore-dataset-final
+* **Streamlit Documentation:** https://docs.streamlit.io/
+* **Plotly Python Library:** https://plotly.com/python/
+* **SQLite Documentation:** https://www.sqlite.org/docs.html
+* **Pandas Documentation:** https://pandas.pydata.org/docs/
